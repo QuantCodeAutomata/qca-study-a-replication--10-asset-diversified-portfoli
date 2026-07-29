@@ -1,0 +1,13 @@
+check,T,K,symmetric,unit_diagonal,bounded_off_diagonal,psd_after_repair,min_eigenvalue,min_eigenvalue_repaired,zero_sign_correct,num,den,score,decay_monotone,half_life_ratio_correct,decayed_symmetric,decayed_unit_diagonal,blended_symmetric,blended_unit_diag,blended_bounded,covariance_diagonal_matches_variances,corner_weight_1.5,computed,diag_weight_correct,expected,axis_weight_correct,homogeneous_mgs_mean_offdiag,homogeneous_gs_mean_offdiag,heterogeneous_mgs_mean_offdiag,heterogeneous_gs_mean_offdiag,outlier_mgs_robustness,outlier_gs_robustness,ties_handled
+T20_K3,20.0,3.0,True,True,True,True,0.7915860639414546,0.7915860639414543,,,,,,,,,,,,,,,,,,,,,,,,
+T50_K5,50.0,5.0,True,True,True,True,0.738015977996365,0.738015977996365,,,,,,,,,,,,,,,,,,,,,,,,
+T100_K10,100.0,10.0,True,True,True,True,0.553183661224435,0.5531836612244344,,,,,,,,,,,,,,,,,,,,,,,,
+zero_sign,,,,,,,,,True,1.268362135697497,5.003284554969722,0.2535058963291711,,,,,,,,,,,,,,,,,,,,
+temporal_decay,,,,,,,,,,,,,True,True,True,True,,,,,,,,,,,,,,,,
+multi_signal,,,,,,,,,,,,,,,,,True,True,True,,,,,,,,,,,,,
+cov_diagonal,,,,,,,,,,,,,,,,,,,,True,,,,,,,,,,,,
+appendix_b_corner,,,,,,,,,,,,,,,,,,,,,True,1.5,,,,,,,,,,
+appendix_b_diag,,,,,,,,,,,,,,,,,,,,,,1.3535533905932737,True,1.3535533905932737,,,,,,,,
+appendix_b_axis,,,,,,,,,,,,,,,,,,,,,,0.8164965809277259,,0.8164965809277259,True,,,,,,,
+mgs_vs_gs,,,,,,,,,,,,,,,,,,,,,,,,,,0.2560246170326372,0.47369565217391313,0.3034260960037209,0.5238537768465529,0.008836681978095354,1.2,True
+n_sensitivity,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

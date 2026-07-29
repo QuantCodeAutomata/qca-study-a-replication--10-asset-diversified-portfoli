@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+env/
+*.ipynb_checkpoints/
+.DS_Store
+*.log
+*.csv.bak
+# Raw Massive API data dumps (exploratory)
+/tmp/
+*.parquet.tmp
